@@ -1,0 +1,176 @@
+{
+  "happy": [
+    {
+      "id": "happy_1",
+      "lyric": "Here comes the sun, doo-doo-doo-doo, here comes the sun",
+      "song": "Here Comes the Sun",
+      "artist": "The Beatles",
+      "audio_url": "https://example.com/audio/here-comes-the-sun.mp3"
+    },
+    {
+      "id": "happy_2",
+      "lyric": "Clap along if you feel like a room without a roof",
+      "song": "Happy",
+      "artist": "Pharrell Williams",
+      "audio_url": "https://example.com/audio/happy.mp3"
+    },
+    {
+      "id": "happy_3",
+      "lyric": "Don't stop believin', hold on to that feelin'",
+      "song": "Don't Stop Believin'",
+      "artist": "Journey"
+    },
+    {
+      "id": "happy_4",
+      "lyric": "I can see clearly now the rain is gone",
+      "song": "I Can See Clearly Now",
+      "artist": "Johnny Nash",
+      "audio_url": "https://example.com/audio/i-can-see-clearly.mp3"
+    },
+    {
+      "id": "happy_5",
+      "lyric": "What a wonderful world this could be",
+      "song": "What a Wonderful World",
+      "artist": "Louis Armstrong"
+    }
+  ],
+  "sad": [
+    {
+      "id": "sad_1",
+      "lyric": "All around me are familiar faces, worn out places, worn out faces",
+      "song": "Mad World",
+      "artist": "Gary Jules"
+    },
+    {
+      "id": "sad_2",
+      "lyric": "I'm a creep, I'm a weirdo, what the hell am I doing here?",
+      "song": "Creep",
+      "artist": "Radiohead",
+      "audio_url": "https://example.com/audio/creep.mp3"
+    },
+    {
+      "id": "sad_3",
+      "lyric": "Hello darkness, my old friend, I've come to talk with you again",
+      "song": "The Sound of Silence",
+      "artist": "Simon & Garfunkel",
+      "audio_url": "https://example.com/audio/sound-of-silence.mp3"
+    },
+    {
+      "id": "sad_4",
+      "lyric": "It's a cold and it's a broken Hallelujah",
+      "song": "Hallelujah",
+      "artist": "Jeff Buckley"
+    },
+    {
+      "id": "sad_5",
+      "lyric": "Yesterday, all my troubles seemed so far away",
+      "song": "Yesterday",
+      "artist": "The Beatles",
+      "audio_url": "https://example.com/audio/yesterday.mp3"
+    }
+  ],
+  "angry": [
+    {
+      "id": "angry_1",
+      "lyric": "I'm so angry I could scream, I'm so angry I could cry",
+      "song": "Angry",
+      "artist": "The Rolling Stones"
+    },
+    {
+      "id": "angry_2",
+      "lyric": "You've got another thing comin', you've got another thing comin'",
+      "song": "You've Got Another Thing Comin'",
+      "artist": "Judas Priest",
+      "audio_url": "https://example.com/audio/another-thing-comin.mp3"
+    },
+    {
+      "id": "angry_3",
+      "lyric": "I will survive, as long as I know how to love, I know I'll stay alive",
+      "song": "I Will Survive",
+      "artist": "Gloria Gaynor",
+      "audio_url": "https://example.com/audio/i-will-survive.mp3"
+    },
+    {
+      "id": "angry_4",
+      "lyric": "We will, we will rock you, we will, we will rock you",
+      "song": "We Will Rock You",
+      "artist": "Queen"
+    },
+    {
+      "id": "angry_5",
+      "lyric": "I'm not gonna take it anymore, no, I ain't gonna take it anymore",
+      "song": "We're Not Gonna Take It",
+      "artist": "Twisted Sister"
+    }
+  ],
+  "romantic": [
+    {
+      "id": "romantic_1",
+      "lyric": "I will always love you, I will always love you",
+      "song": "I Will Always Love You",
+      "artist": "Whitney Houston",
+      "audio_url": "https://example.com/audio/i-will-always-love-you.mp3"
+    },
+    {
+      "id": "romantic_2",
+      "lyric": "All you need is love, love, love is all you need",
+      "song": "All You Need Is Love",
+      "artist": "The Beatles",
+      "audio_url": "https://example.com/audio/all-you-need-is-love.mp3"
+    },
+    {
+      "id": "romantic_3",
+      "lyric": "Can't help falling in love with you",
+      "song": "Can't Help Falling in Love",
+      "artist": "Elvis Presley"
+    },
+    {
+      "id": "romantic_4",
+      "lyric": "I just called to say I love you",
+      "song": "I Just Called to Say I Love You",
+      "artist": "Stevie Wonder",
+      "audio_url": "https://example.com/audio/i-just-called.mp3"
+    },
+    {
+      "id": "romantic_5",
+      "lyric": "Love me tender, love me sweet, never let me go",
+      "song": "Love Me Tender",
+      "artist": "Elvis Presley"
+    }
+  ],
+  "motivational": [
+    {
+      "id": "motivational_1",
+      "lyric": "The wheels on the bus go round and round",
+      "song": "The Wheels on the Bus",
+      "artist": "Traditional",
+      "audio_url": "https://example.com/audio/wheels-on-bus.mp3"
+    },
+    {
+      "id": "motivational_2",
+      "lyric": "Row, row, row your boat gently down the stream",
+      "song": "Row, Row, Row Your Boat",
+      "artist": "Traditional"
+    },
+    {
+      "id": "motivational_3",
+      "lyric": "Twinkle twinkle little star, how I wonder what you are",
+      "song": "Twinkle Twinkle Little Star",
+      "artist": "Traditional",
+      "audio_url": "https://example.com/audio/twinkle-twinkle.mp3"
+    },
+    {
+      "id": "motivational_4",
+      "lyric": "Mary had a little lamb, its fleece was white as snow",
+      "song": "Mary Had a Little Lamb",
+      "artist": "Traditional"
+    },
+    {
+      "id": "motivational_5",
+      "lyric": "Old MacDonald had a farm, E-I-E-I-O",
+      "song": "Old MacDonald Had a Farm",
+      "artist": "Traditional",
+      "audio_url": "https://example.com/audio/old-macdonald.mp3"
+    }
+  ]
+}
